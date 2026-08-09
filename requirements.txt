@@ -1,0 +1,7 @@
+streamlit>=1.37
+pandas>=2.2
+openpyxl>=3.1
+python-telegram-bot==21.*
+
+msal>=1.31
+requests>=2.32
